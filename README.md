@@ -1,16 +1,17 @@
-## Hi there 👋
+# Hi everyone, I'm EmeraldCompass68 📚
 
-<!--
-**EmeraldCompass68/EmeraldCompass68** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Network engineer. Lifelong learner.
 
-Here are some ideas to get you started:
+> Hi there. Data scientist, JavaScript & React enjoyer. Loves skateboarding. ☕ 🌙
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- ⚡ I learned Git before I learned HTML.
+- 🧪 Exploring Linux
+- 📚 Learning Haskell and Perl
+- HTML & CSS, C++, Lua, Python & Django, Scala, TypeScript & Next.js
+- Enjoys tabletop RPGs
+- Usually outside when the weather cooperates
+- Linux
+- type systems
+- databases
+- 🌱 Learning Japanese and Slovak
+- 🔭 Currently building a game prototype
